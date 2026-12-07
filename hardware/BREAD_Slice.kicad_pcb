@@ -2045,7 +2045,7 @@
 			(uuid "4a296d0f-b387-4df6-81e4-851096793ab2")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0805_HandSoldering.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2275,7 +2275,7 @@
 			(uuid "00ac04dd-f84a-4857-983f-ebc1e6805d4d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d_models/LED_0805_2012Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3235,7 +3235,7 @@
 			(uuid "a0622889-e8e8-4044-8c00-06e91ca551c1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d_models/LED_0805_2012Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3437,7 +3437,7 @@
 			(uuid "e93ea09b-b92b-4522-8511-d0d85d6a7675")
 		)
 		(embedded_fonts no)
-		(model "Housings_SOT-23_SOT-143_TSOT-6.3dshapes/SOT-23-6.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5061,7 +5061,7 @@
 			(uuid "63f0b964-d5bf-44eb-8793-c029cf675b4e")
 		)
 		(embedded_fonts no)
-		(model "Housings_SOT-23_SOT-143_TSOT-6.3dshapes/SOT-23-6.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5291,7 +5291,7 @@
 			(uuid "ffee33e9-1857-49ab-a142-f99b53e46374")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d_models/LED_0805_2012Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5521,7 +5521,7 @@
 			(uuid "55cae785-8700-4dd4-8e86-777f058202f2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d_models/LED_0805_2012Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9358,7 +9358,7 @@
 			(uuid "abe11149-1b74-4380-8275-ae049a93e8c2")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0805_HandSoldering.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10108,7 +10108,7 @@
 			(uuid "eb4a9ddd-9741-4129-b505-ccf3bc90b91b")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d_models/LED_0805_2012Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11463,7 +11463,7 @@
 			(uuid "7e2c6e75-bf3b-40a1-bb9b-11a2e934c657")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d_models/LED_0805_2012Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
