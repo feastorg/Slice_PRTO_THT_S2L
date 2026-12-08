@@ -7,6 +7,11 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "SLC_PRTO_THT G3 r1")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -11504,7 +11509,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "22u 25V X5R"
 			(at 0 -1.85 180)
 			(layer "B.Fab")
 			(uuid "38066050-c40a-425e-9ecf-e35d7e50e0dd")
@@ -12200,34 +12205,9 @@
 			)
 		)
 		(fp_text user "*"
-			(at -1.55575 2.601 180)
-			(unlocked yes)
-			(layer "B.SilkS")
-			(uuid "7cd11847-e5e8-4413-a7b9-68d71b067f67")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(fp_text user "*"
 			(at -0.4699 1.4224 180)
 			(layer "B.Fab")
 			(uuid "6d28040d-03a2-4ff2-b09a-63a6d7be2ae1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(fp_text user "*"
-			(at -0.4699 1.4224 180)
-			(layer "B.Fab")
-			(uuid "d76da05f-4b7e-437c-aece-cdeccb662c40")
 			(effects
 				(font
 					(size 1 1)
@@ -12433,7 +12413,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100n 50V X7R"
 			(at 0 -1.85 180)
 			(layer "B.Fab")
 			(uuid "a194b8c8-bf42-45f2-b61e-b8e3b728cdf5")
@@ -12640,7 +12620,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "22u 16V X5R"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "f0c236e3-cfe1-4af4-8050-4c664287d5b0")
@@ -12897,6 +12877,19 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "35d37481-cf8e-4604-a8ac-28d103657510")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/8f6e66ea-0653-4496-a712-a85c87757357")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -13052,6 +13045,19 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 0 0 -90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ad0a21e4-5b04-4eef-a4bd-09b9ab49a774")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/48b072fa-6e65-4186-9d2a-7f4b91a5387b")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -13158,7 +13164,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "22u 16V X5R"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "15d37c7c-2d6b-4eb7-a630-72088728eb74")
@@ -13414,6 +13420,19 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 -90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "73a8d3e3-8bc9-4a7d-a414-c16558a66fa5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/fb053145-4b0e-40e8-91a3-aea469255b5a")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -13520,7 +13539,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "4.7uH"
+		(property "Value" "4.7uH Isat>=1.4A"
 			(at 0 -2.28 0)
 			(layer "B.Fab")
 			(uuid "aa0338ce-d759-4269-8041-aceab5fedd00")
@@ -13552,6 +13571,19 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2a75483d-7df8-43fe-bc55-53df1d0e8790")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "DFE322520FD-4R7M=P2"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "beb28b4e-773d-49da-82a8-e32e4b51cce1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14730,7 +14762,7 @@
 			)
 		)
 	)
-	(gr_text "BREAD Slice\nPrototyping\nTHT Components\nSLC_PRTO_THT\nR1 11-2026"
+	(gr_text "BREAD Slice\nPrototyping\nTHT Components\nSLC_PRTO_THT\nG3 r1 12-2026"
 		(at 128.8 50.5 270)
 		(layer "F.SilkS")
 		(uuid "5abfd3cf-8b82-409d-b0dd-ab0b45a460bd")
