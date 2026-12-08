@@ -7447,10 +7447,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4dcd1af2-9cec-4dc8-95d3-4f0e1f474ef1")
 		(property "Reference" "J1"
-			(at 99.06 36.8299 0)
+			(at 97.79 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7461,14 +7460,13 @@
 			)
 		)
 		(property "Value" "Conn_01x10_Socket"
-			(at 99.06 39.3699 0)
+			(at 100.33 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Horizontal"
@@ -8973,25 +8971,25 @@
 		(dnp no)
 		(uuid "8f6e66ea-0653-4496-a712-a85c87757357")
 		(property "Reference" "C7"
-			(at 95.504 77.47 0)
+			(at 92.456 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 95.504 80.01 0)
+			(at 92.456 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
