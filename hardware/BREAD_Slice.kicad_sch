@@ -9035,6 +9035,17 @@
 				)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 93.98 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "87418977-9db8-4a97-9312-1388227b0b87")
 		)
@@ -9545,6 +9556,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 140.97 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5c342450-8643-4f08-b9f0-5a6eda0dec1b")
 		)
@@ -9614,6 +9636,17 @@
 			)
 		)
 		(property "Description" "Pulls the bus e-stop line down: an open line reads LOW (stop)"
+			(at 148.59 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 148.59 31.75 0)
 			(hide yes)
 			(show_name no)
