@@ -9907,6 +9907,17 @@
 		)
 		(uuid "f4b96718-8eb8-4a3b-9c9d-a3670464408d")
 	)
+	(text "Build option B (12 V to Nano VIN) is not offered on this revision; see r2."
+		(exclude_from_sim no)
+		(at 121.92 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "04343cb8-c6d1-44fc-bba0-279bbf037f7b")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
