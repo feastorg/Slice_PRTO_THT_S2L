@@ -604,6 +604,32 @@
 				)
 			)
 		)
+		(property "MPN" "A000005"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d6b9390-94a9-4f7b-ad02-da314846ad8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0dfd902-ae32-4be7-84aa-33d39fb23d39")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Arduino*Nano*")
 		(path "/00000000-0000-0000-0000-00005fcad89b")
 		(sheetname "/")
@@ -1598,7 +1624,7 @@
 		(path "/7d68063e-a94f-422d-b4af-5b7d9581d334")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -1849,7 +1875,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.604 0)
@@ -2118,7 +2144,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.86 -0.96)
@@ -2350,7 +2376,7 @@
 		(path "/3455f4c4-13fd-4b9a-a089-cfbde317e012")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -2616,7 +2642,7 @@
 		(path "/29356a79-0312-4e1f-b403-e58fee971d84")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -2899,6 +2925,32 @@
 				)
 			)
 		)
+		(property "MPN" "WS2812B-4020"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6cba4e1-749e-41df-adc7-28982314d632")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98198795-3236-47fe-98bd-41f116d50ad5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/dd2978b6-62bd-4ba7-ace9-f330b52df6d7")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -3089,7 +3141,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.86 -0.96)
@@ -3317,7 +3369,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.25 -1.45)
@@ -3523,7 +3575,7 @@
 		(path "/4d23e04b-5577-4d0f-b7e8-dc26983d27c4")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -3820,7 +3872,7 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(attr through_hole board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start 11.64 -1.15)
@@ -4942,7 +4994,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.25 -1.45)
@@ -5146,7 +5198,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.86 -0.96)
@@ -5376,7 +5428,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.86 -0.96)
@@ -5558,7 +5610,7 @@
 		(at 188.275 121.775 90)
 		(descr "Terminal Block 4Ucon ItemNo. 10689, 12 pins, pitch 3.5mm, size 42.7x7mm, drill diameter 1.2mm, pad diameter 2.4mm, http://www.4uconnector.com/online/object/4udrawing/10689.pdf, script-generated using https://gitlab.com/kicad/libraries/kicad-footprint-generator/-/tree/master/scripts/TerminalBlock_4Ucon")
 		(tags "THT Terminal Block 4Ucon ItemNo. 10689 pitch 3.5mm size 42.7x7mm drill 1.2mm pad 2.4mm")
-		(property "Reference" "REF**"
+		(property "Reference" "J10"
 			(at 19.25 -4.46 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5608,7 +5660,7 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(attr through_hole board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 40.72 -3.52)
@@ -6330,7 +6382,7 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(attr through_hole board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start 14.19 -1.15)
@@ -7418,7 +7470,7 @@
 		(at 188.3 77.75 90)
 		(descr "Terminal Block 4Ucon ItemNo. 19965, 8 pins, pitch 3.5mm, size 28.7x7mm, drill diameter 1.2mm, pad diameter 2.4mm, http://www.4uconnector.com/online/object/4udrawing/19965.pdf, script-generated using https://gitlab.com/kicad/libraries/kicad-footprint-generator/-/tree/master/scripts/TerminalBlock_4Ucon")
 		(tags "THT Terminal Block 4Ucon ItemNo. 19965 pitch 3.5mm size 28.7x7mm drill 1.2mm pad 2.4mm")
-		(property "Reference" "REF**"
+		(property "Reference" "J9"
 			(at 12.25 -4.46 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7468,7 +7520,7 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(attr through_hole board_only exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 26.72 -3.52)
@@ -8025,6 +8077,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2db45f2e-8601-446d-ba01-046480655033")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PPTC101LGBN-RC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4db30927-dc87-4075-bee1-e91676d64432")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14597af6-ba7f-4efb-857c-f68a2818cd83")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9176,7 +9254,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.604 0)
@@ -9447,7 +9525,7 @@
 		(path "/a24602ea-e6b6-4753-ad4b-a6947e7a811a")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -9701,7 +9779,7 @@
 		(path "/d5c8f661-0f3d-4018-8065-7b86e909d74a")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -9965,7 +10043,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.86 -0.96)
@@ -10197,7 +10275,7 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(attr through_hole board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -11057,7 +11135,7 @@
 		(path "/9862ab5e-5ca1-46f8-895e-ed68f7a3e5a2")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -11320,7 +11398,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.86 -0.96)
@@ -11554,6 +11632,34 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CL31A226KAHNNNE"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "48930ab2-b88b-457f-8162-0e986e841e9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f6dcc527-d44c-4d85-84c3-521d9c24b79e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/e3782e5b-4fc4-4be7-aca2-72372ad458b1")
 		(sheetname "/")
@@ -11752,6 +11858,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "dcf9f1a8-36af-4c48-b420-aa0709fbf85b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "AP63205WU-7"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "24de1b8a-19f1-4b03-a4e6-3121c0caf314")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2071056"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "aad0255f-09fe-4e6c-a258-e97f637a016d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12458,6 +12592,34 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CL31B104KBCNNNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d53b91c4-cd9a-45c3-a84d-b72f2aeec307")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C24497"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fe49c4e1-1939-41d9-84e6-1a85f0886518")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/2652242f-bdfd-4285-8d2a-ef528f3cd86e")
 		(sheetname "/")
@@ -12657,6 +12819,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d62f5f9a-edfc-4392-a51b-43f085d2d3dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "CL31A226KAHNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c7856c8b-7a6b-4026-8a1c-e2977f4b6ecf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c843adbc-6181-450b-873e-c59aeabc0395")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12895,6 +13085,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "92d0f879-bf8f-4823-9ba6-0052cc2ad00d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/8f6e66ea-0653-4496-a712-a85c87757357")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -13050,11 +13254,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL"
+		(property "MPN" "0805W8F1001T5E"
 			(at 0 0 -90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "ad0a21e4-5b04-4eef-a4bd-09b9ab49a774")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c9fe6f51-7205-4bd3-a97b-191434471b31")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13201,6 +13419,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2773cd5c-8203-41f5-921c-4e1f7ff4b9fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "CL31A226KAHNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b898e356-6864-4105-a128-876ef1ed9704")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cf9e76f0-2e1a-4ef6-a176-954e4960427e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13425,11 +13671,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0805FR-07100KL"
+		(property "MPN" "0805W8F1003T5E"
 			(at 0 0 -90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "73a8d3e3-8bc9-4a7d-a414-c16558a66fa5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C149504"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "19d0f42b-2e14-4e8f-97df-04cc2e5a9395")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13589,6 +13849,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "beb28b4e-773d-49da-82a8-e32e4b51cce1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2045343"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1e738380-40d9-4c02-993f-7b646fbad8f2")
 			(effects
 				(font
 					(size 1.27 1.27)
