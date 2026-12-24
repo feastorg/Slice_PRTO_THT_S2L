@@ -42,6 +42,8 @@ GND, are logic ground. A grid pad with no number and no mark stands alone.
 own hole beside it. The two 1206 places in one adapter are in series, and the
 joint between them has no hole.
 
+**30 V DC at most, never mains,** on the grids and the screw terminals.
+
 **The grid holes are 0.76 mm:** they take wire and most component leads, but not
 0.64 mm square header pins. J2-J8 and the adapters' holes are 1.0 mm.
 
@@ -49,14 +51,22 @@ joint between them has no hole.
 
 | Pin | Net | Purpose |
 | --- | --- | --- |
-| D2 | ESTOP | E-stop input, LOW = stop (1 kΩ in series, 100 kΩ to GND) |
-| D3 | INT | bus INT |
-| D4 | SYNC | bus SYNC |
+| D2 | E_STOP_D2 | E-stop input, LOW = stop, through the buffer U2 |
+| D3 | INT/D3 | bus INT, through JP3 |
+| D4 | SYNC/D4 | bus SYNC, through JP4 |
 | D5 | LED | status LED (WS2812B, D1) |
 | D6–D10 | D6–D10 | J5 |
 | D11–D13 | D11–D13 | J7 |
 | A0–A3, A6, A7 | A0–A3, A6, A7 | J6 |
-| A4, A5 | I2C_DAT, I2C_CLK | bus I2C |
+| A4 | I2C_DAT/A4 | bus I2C SDA, through JP2 |
+| A5 | I2C_CLK/A5 | bus I2C SCL, through JP1 |
+
+**D2 is the stack's e-stop. Never make it an output and never switch its pull-up on. Do not run
+example sketches that use pins 2 to 5:** D3, D4 and D5 are INT, SYNC and the status LED.
+U2 keeps such a sketch from holding the other Slices at run, but this Slice would no longer see a stop.
+
+JP1–JP4, named on the silkscreen beside "JP: BUS", are solder jumpers, bridged
+as made. Cut one to free its Nano pin from the bus.
 
 The Nano's VIN and 3V3 pins are not connected; it runs from the slice's
 +5V.
@@ -65,7 +75,8 @@ The Nano's VIN and 3V3 pins are not connected; it runs from the slice's
 
 - Built: not yet built. The silkscreen title reads "BREAD Slice /
   Prototyping / THT Components / SLC_PRTO_THT / G3 r1 12-2026".
-- Hand parts: A1 (Arduino A000005), D1 and J1 (Sullins PPTC101LGBN-RC).
+- Hand parts: A1 (Arduino A000005) in two 1x15 2.54 mm female headers (Sullins PPTC151LFBN-RC or
+  equal), D1 and J1 (Sullins PPTC101LGBN-RC). JLC places the other 15 parts, all on the back.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering
   the hand parts; a break-off tab sits partly in front of D1.
 - Tested: none recorded.
@@ -74,11 +85,12 @@ The Nano's VIN and 3V3 pins are not connected; it runs from the slice's
 
 ## Use
 
-**Do not plug USB into a Slice that sits in an unpowered Loaf.** USB feeds the
-Nano's +5V. From there current runs back through the buck (L1, then U1's
-internal switch) onto the +12V bus, at about 4 V by calculation. Every Slice in
-the Loaf shares that bus, so one laptop port may try to power them all. Power
-the Loaf first, or take the Slice out.
+**Fit the Loaf's printed guide, supply off, and check that pin 1 meets pin 1.** One pin off puts 12 V
+on the bus lines.
+
+**USB does not feed the Loaf.** On USB alone, everything on this Slice's +5V runs from the PC's
+port. The Nano's own fuse is 500 mA. D3 keeps USB off the +12V bus, apart from its leakage
+(B340A: 0.5 mA at most at 25 °C, 20 mA at 100 °C), and the buck stays off until the bus has 7 to 8 V.
 
 Firmware: none yet. A sketch for this board reads the e-stop (D2) with no
 internal pull-up, as [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
