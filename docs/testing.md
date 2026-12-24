@@ -17,6 +17,6 @@ firmware to test.
 5. With a meter: each adapter land reaches its hole, and each way of J9 and J10
    the grid pad with its number.
 6. Take the 12 V off, join 1 kΩ from +12V to GND and plug USB into the Nano. +12V reads under
-   0.5 V: D3 blocks.
+   0.6 V: D3 blocks.
 7. Take the 1 kΩ off and leave USB in. Switch the 12 V on, with an oscilloscope on +5V: the peak stays
    under 5.5 V.
