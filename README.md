@@ -20,8 +20,8 @@ take 3.5 mm 4UCON blocks, items 19965 (8-way) and 10689 (12-way).
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
-| J9 | 1–8 | 8-way screw terminal block, 3.5 mm, on the right edge; not connected on the board |
-| J10 | 9–20 | 12-way screw terminal block, 3.5 mm, on the right edge; not connected on the board |
+| J9 | 1–8 | 8-way screw terminal block, 3.5 mm, on the right edge; each way wired to the grid pad with its number |
+| J10 | 9–20 | 12-way screw terminal block, 3.5 mm, on the right edge; each way wired to the grid pad with its number |
 | J5 | D6 D7 D8 D9 D10 | pin 1 D6 through pin 5 D10 |
 | J7 | D11 D12 D13 | pin 1 D11 through pin 3 D13 |
 | J3 | RESET | Nano ~RESET on both pins |
@@ -30,11 +30,20 @@ take 3.5 mm 4UCON blocks, items 19965 (8-way) and 10689 (12-way).
 | J8 | GND | logic ground, all 3 pins |
 | J4 | AREF | Nano AREF on both pins |
 
-J9 and J10 connect to nothing, are not on the schematic, and their references
-are not printed on the board. Pads numbered 1–20 at the right of the pad grids
-carry the same numbers, for wiring a circuit to its terminal by hand. In the large pad grid, the two
-rows at its top and the two at its bottom, marked GND, are logic ground;
-every other grid and adapter pad is unconnected.
+**J9 and J10 are wired to the grid.** Each terminal joins the grid pad with the
+same number, 1–20, at the right of the pad grids, by a 1.0 mm track on the back:
+about 2 A for a 10 °C rise (IPC-2221, 1 oz). They are not on the schematic, and
+their references are not printed on the board.
+
+In the large pad grid, the two rows at its top and the two at its bottom, marked
+GND, are logic ground. A grid pad with no number and no mark stands alone.
+
+**The adapters:** each land of the 0805, 1206 and SOT-23-6 adapters goes to its
+own hole beside it. The two 1206 places in one adapter are in series, and the
+joint between them has no hole.
+
+**The grid holes are 0.76 mm:** they take wire and most component leads, but not
+0.64 mm square header pins. J2-J8 and the adapters' holes are 1.0 mm.
 
 ## Nano pin map
 
@@ -64,6 +73,12 @@ The Nano's VIN and 3V3 pins are not connected; it runs from the slice's
   (the template's input parts, which this board lacks).
 
 ## Use
+
+**Do not plug USB into a Slice that sits in an unpowered Loaf.** USB feeds the
+Nano's +5V. From there current runs back through the buck (L1, then U1's
+internal switch) onto the +12V bus, at about 4 V by calculation. Every Slice in
+the Loaf shares that bus, so one laptop port may try to power them all. Power
+the Loaf first, or take the Slice out.
 
 Firmware: none yet. A sketch for this board reads the e-stop (D2) with no
 internal pull-up, as [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
